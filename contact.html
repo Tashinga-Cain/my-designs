@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B192F">
+    <title>Contact TashDesign</title>
+    <link rel="stylesheet" href="contact.css">
+    <script src="contact.js" defer></script>
+</head>
+<body>
+    <main class="contact-page">
+        <section class="contact-card" aria-labelledby="contact-title">
+            <a class="back-link" href="index.html">Back to portfolio</a>
+            <h1 id="contact-title">Let's work together</h1>
+            <p class="contact-intro">Leave your details and a message, and I'll get back to you.</p>
+
+            <form id="contact-form" data-recipient-email="mabhizatashinga@gmail.com">
+                <div class="contact-fields">
+                    <div class="form-field">
+                        <label for="first-name">Name</label>
+                        <input id="first-name" name="firstName" type="text" autocomplete="given-name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="surname">Surname</label>
+                        <input id="surname" name="surname" type="text" autocomplete="family-name" required>
+                    </div>
+                    <div class="form-field form-field-full">
+                        <label for="phone">Phone number</label>
+                        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                    </div>
+                    <div class="form-field form-field-full">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                </div>
+                <button class="send-button" type="submit">Prepare email</button>
+                <p class="contact-note" id="email-status" aria-live="polite">
+                    Submitting opens your email app. Review the message and press Send to deliver it.
+                </p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
